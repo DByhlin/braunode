@@ -20,3 +20,11 @@
 3. **Fermentation & Telemetry:** **BrauNode Ferm** regulates heating/cooling SSRs using live gravity/temp telemetry pushed from **iSpindel** or **BrauNode Bridge** (`POST /ispindel` from Tilt / RAPT Pill).
 4. **Packaging & Pouring:** Deposit finished kegs, bottles, or cans into **BrauNode Vault** (`POST /api/deposit`) or transfer directly to **BrauNode Tap** (`POST /ferm_handoff`). **BrauNode Tap** can also browse and withdraw cellar kegs from **Vault** (`GET /api/kegs` -> `POST /api/withdraw`) and track live pours via 6 load cells.
 5. **Unified Monitoring:** **BrauNode Dash** discovers all active nodes on the network and polls `GET /api/status` for a single-screen brewery overview.
+
+---
+
+## Disclaimer & Safety Notice
+
+* **AI-Assisted Development:** This software and configuration suite was created using AI-assisted ("vibe-coded") development. While tested on live hardware, it may contain edge-case bugs or unintended behavior. Review, test, and verify all configurations thoroughly before relying on them for unattended operation.
+* **Mains Voltage & Hardware Safety:** **BrauNode** projects interface with 230V/120V AC mains electricity, high-wattage heating elements, liquids, and refrigeration compressors. Improper wiring or component selection can result in electric shock, fire, property damage, or severe injury. Only qualified individuals should work with mains-voltage wiring, and all builds must include appropriate physical safety devices (GFCI/RCD breakers, proper earthing, thermal fuses, and rated SSR heatsinks).
+* **No Warranty / Limitation of Liability:** This project is provided **"AS IS"**, without warranty of any kind, express or implied. In no event shall the author(s) or contributors be held liable for any claim, damages, hardware failure, spoiled batches, or other liability arising from the use or misuse of this software or wiring documentation. Use entirely at your own risk.
