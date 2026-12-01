@@ -7,7 +7,7 @@
 | Repository | Hardware | Role | Web UI |
 | :--- | :--- | :--- | :--- |
 | [**braunode-brew**](https://github.com/DByhlin/braunode-brew) | Waveshare ESP32-S3-Touch-LCD-7 (`800×480`) | Universal AIO & Braumeister mash/boil PID controller & BeerXML importer | `/brewcontrol` |
-| [**braunode-ferm**](https://github.com/DByhlin/braunode-ferm) | Waveshare ESP32-S3-Touch-LCD-7 (`480×800`) | 4-stage fermentation controller with iSpindel & DS18B20 dual-sensor failover | `/fermcontrol` |
+| [**braunode-ferm**](https://github.com/DByhlin/braunode-ferm) | Waveshare ESP32-S3-Touch-LCD-7 (`480×800`) | 4-stage fermentation controller with iSpindel (or Tilt/Rapt Pill through BrauNode Bridge) & DS18B20 dual-sensor failover | `/fermcontrol` |
 | [**braunode-tap**](https://github.com/DByhlin/braunode-tap) | Waveshare ESP32-S3-Touch-LCD-7 (`800×480`) | Kegerator climate controller & 6-channel NAU7802 load-cell digital taplist | `/tapcontrol` |
 | [**braunode-vault**](https://github.com/DByhlin/braunode-vault) | ESP32-S3-DevKitC-1 (`N16R8`, Headless) | Cellar keg/bottle/can & raw ingredient inventory database | `/vault` |
 | [**braunode-bridge**](https://github.com/DByhlin/braunode-bridge) | ESP32-S3-DevKitC-1 (`N16R8`, Headless) | Passive BLE-to-Wi-Fi gateway for Tilt & RAPT Pill hydrometers | `/bridge` |
