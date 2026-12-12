@@ -1,3 +1,7 @@
+<p align="center">
+<img width="298" height="267" alt="braunode_emblem" src="https://github.com/user-attachments/assets/22f5a6cb-c973-4ac0-a018-766cb9986261" />
+</p>
+
 # BrauNode — Modular ESP32-S3 Brewery Automation
 
 **BrauNode** is an open, offline-resilient brewery automation ecosystem built on **ESPHome** and **LVGL**. Each module runs independently on ESP32-S3 hardware with flash-persisted state and local web UIs, while automatically discovering sibling nodes via **mDNS** (`_braunode-*._tcp`) and exchanging lightweight **HTTP JSON** handoffs.
