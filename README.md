@@ -1,3 +1,5 @@
+**BrauNode** is currently under closed testing, but will be made public when tested somewhat thoroughly. For now (2026-12-12), all software is working but requires testing with the hardware. Also working on 3D Printed enclosures for each node.
+
 <p align="center">
 <img width="298" height="267" alt="braunode_emblem" src="https://github.com/user-attachments/assets/22f5a6cb-c973-4ac0-a018-766cb9986261" />
 </p>
