@@ -1,4 +1,4 @@
-**BrauNode** is currently under closed testing, but will be made public when tested somewhat thoroughly.
+**BrauNode** is currently under closed testing, but will be made public when tested somewhat thoroughly (hopefully at the end of Q1 2027).
 For now (2026-12-12), all software is working but requires testing with final hardware.
 Also working on 3D Printed enclosures for each node.
 
