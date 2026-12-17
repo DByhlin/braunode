@@ -2,6 +2,8 @@
 For now (2026-12-12), all software is working but requires testing with final hardware.
 Also working on 3D Printed enclosures for each node.
 
+**Update 2026-12-18**: Some bugfixes for all nodes while "drytesting" the last few days. Currently focusing on BrauNode Dash and how the telemetry/graphs are presented. The 3D Printed enclosures are also taking shape, you will need to be able to print in both ABS and TPU. GX12-3 connectors for all DS18B20 sensors, as well as PowerCon connectors for everything 230v.
+
 <p align="center">
 <img width="298" height="267" alt="braunode_emblem" src="https://github.com/user-attachments/assets/22f5a6cb-c973-4ac0-a018-766cb9986261" />
 </p>
